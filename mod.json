@@ -1,0 +1,26 @@
+{
+  "geode": "6.2.0",
+  "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+  "version": "v1.0.0",
+  "id": "mynotes.level-notes",
+  "name": "Level Notes",
+  "developer": "MyNotes",
+  "description": "A notepad for every level, with an AI helper.",
+  "resources": {
+    "fonts": {
+      "notes": {
+        "path": "DejaVuSans.ttf",
+        "size": 48,
+        "charset": "32-126,160-383,913-969,1025-1105,8211-8230,8364,8592-8595,9733-9734,9829,10003-10007"
+      }
+    }
+  },
+  "settings": {
+    "open-notes": { "type": "keybind", "name": "Open notes", "default": "N" },
+    "level-button": { "type": "bool", "name": "Notes button while playing", "default": true },
+    "text-size": { "type": "float", "name": "Text size", "default": 1.0, "min": 0.4, "max": 2.0 },
+    "api-key": { "type": "string", "name": "AI API key", "default": "" },
+    "api-url": { "type": "string", "name": "AI address", "default": "https://openrouter.ai/api/v1/chat/completions" },
+    "model": { "type": "string", "name": "AI model", "default": "openrouter/free" }
+  }
+}
